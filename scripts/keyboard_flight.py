@@ -28,7 +28,7 @@ class KeyboardFlight(Node):
         self.cmd_pub = self.create_publisher(Twist, '/cmd_vel', 10)
         self.arm_pub = self.create_publisher(Float64MultiArray, '/drone/arm', 10)
 
-        self.hover_throttle = 0.8
+        self.hover_throttle = 1.0
         self.throttle_step = 0.05
         self.attitude_step = 0.05
         self.max_attitude = 0.25
@@ -59,6 +59,10 @@ class KeyboardFlight(Node):
         msg.data = [1.0 if armed else 0.0]
         self.arm_pub.publish(msg)
         self.armed = armed
+
+        if armed:
+            self.current = FlightCommand(linear_z=self.hover_throttle)
+            self.publish_command()
 
     def publish_command(self):
         cmd = Twist()

@@ -107,20 +107,19 @@ private:
     const double yaw      = msg->angular.z * yaw_gain_;
 
     // Quadrotor mixing matrix (X-frame):
-    //   rotor_0 (+x, -y) CCW  → front-right
-    //   rotor_1 (-x, +y) CCW  → rear-left
-    //   rotor_2 (+x, +y) CW   → front-left
-    //   rotor_3 (-x, -y) CW   → rear-right
-    double w0 =  throttle - roll - pitch + yaw;  // front-right CCW
-    double w1 =  throttle + roll + pitch + yaw;  // rear-left  CCW
-    double w2 = -(throttle + roll - pitch - yaw); // front-left CW (negated)
-    double w3 = -(throttle - roll + pitch - yaw); // rear-right CW (negated)
+    // The Gazebo motor model already uses each rotor's turningDirection,
+    // so the command topic should carry positive speeds for all rotors.
+    // Yaw is produced by differential speed, not by negative rotor speed.
+    double w0 =  throttle - roll - pitch + yaw;  // front-right  CCW
+    double w1 =  throttle + roll + pitch + yaw;  // rear-left    CCW
+    double w2 =  throttle + roll - pitch - yaw;  // front-left   CW
+    double w3 =  throttle - roll + pitch - yaw;  // rear-right   CW
 
     // Clamp to safe range
-    w0 = clamp(w0, -max_throttle_, max_throttle_);
-    w1 = clamp(w1, -max_throttle_, max_throttle_);
-    w2 = clamp(w2, -max_throttle_, max_throttle_);
-    w3 = clamp(w3, -max_throttle_, max_throttle_);
+    w0 = clamp(w0, 0.0, max_throttle_);
+    w1 = clamp(w1, 0.0, max_throttle_);
+    w2 = clamp(w2, 0.0, max_throttle_);
+    w3 = clamp(w3, 0.0, max_throttle_);
 
     publishCommands(w0, w1, w2, w3);
 

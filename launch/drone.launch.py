@@ -100,8 +100,8 @@ def generate_launch_description():
         package="covision_drone_spot_micro",
         executable="drone_velocity_commander",
         parameters=[{
-            "base_throttle":  600.0,
-            "max_throttle":   900.0,
+            "base_throttle":  1000.0,
+            "max_throttle":  1100.0,
             "roll_gain":       50.0,
             "pitch_gain":      50.0,
             "yaw_gain":        30.0,

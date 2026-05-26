@@ -111,6 +111,18 @@ foreach(_dir launch config models worlds meshes scripts)
   endif()
 endforeach()
 
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/spot_mini_mini/mini_ros/urdf/")
+  install(DIRECTORY spot_mini_mini/mini_ros/urdf/
+    DESTINATION share/${PROJECT_NAME}/spot_mini_mini/mini_ros/urdf
+  )
+endif()
+
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/spot_mini_mini/mini_ros/stl/")
+  install(DIRECTORY spot_mini_mini/mini_ros/stl/
+    DESTINATION share/${PROJECT_NAME}/spot_mini_mini/mini_ros/stl
+  )
+endif()
+
 # ────────────────────────────────────────────────
 # Register model / resource paths with Gazebo
 # (Fortress uses IGN_GAZEBO_RESOURCE_PATH)
