@@ -1,0 +1,17 @@
+# config/controllers.yaml
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    forward_velocity_controller:
+      type: forward_command_controller/ForwardCommandController
+
+forward_velocity_controller:
+  ros__parameters:
+    joints:
+      - rotor_0_joint
+      - rotor_1_joint
+      - rotor_2_joint
+      - rotor_3_joint
+    interface_name: velocity

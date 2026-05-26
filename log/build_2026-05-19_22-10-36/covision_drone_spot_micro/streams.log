@@ -1,0 +1,76 @@
+[0.025s] Invoking command in '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro -- -j12 -l12
+[0.068s] [35m[1mConsolidate compiler generated dependencies of target drone_velocity_commander[0m
+[0.072s] [35m[1mConsolidate compiler generated dependencies of target sensor_bridge[0m
+[0.106s] [  0%] Built target ament_cmake_python_symlink_covision_drone_spot_micro
+[0.125s] [ 50%] Built target drone_velocity_commander
+[0.137s] [100%] Built target sensor_bridge
+[0.455s] running egg_info
+[0.470s] writing covision_drone_spot_micro.egg-info/PKG-INFO
+[0.471s] writing dependency_links to covision_drone_spot_micro.egg-info/dependency_links.txt
+[0.471s] writing top-level names to covision_drone_spot_micro.egg-info/top_level.txt
+[0.519s] reading manifest file 'covision_drone_spot_micro.egg-info/SOURCES.txt'
+[0.522s] writing manifest file 'covision_drone_spot_micro.egg-info/SOURCES.txt'
+[0.551s] [100%] Built target ament_cmake_python_build_covision_drone_spot_micro_egg
+[0.565s] Invoked command in '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro -- -j12 -l12
+[0.580s] Invoking command in '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro
+[0.586s] -- Install configuration: ""
+[0.587s] -- Execute custom install script
+[0.587s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/lib/covision_drone_spot_micro/drone_velocity_commander
+[0.598s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/lib/covision_drone_spot_micro/sensor_bridge
+[0.604s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/pythonpath.sh
+[0.615s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/pythonpath.dsv
+[0.625s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/PKG-INFO
+[0.637s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.644s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.649s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/top_level.txt
+[0.658s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro/__init__.py
+[0.664s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/launch/drone.launch.py
+[0.670s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/config/controllers.yaml
+[0.677s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/materials/textures/led.jpg
+[0.682s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/materials/textures/spotlight.jpg
+[0.688s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/iris.dae
+[0.694s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/led.dae
+[0.703s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/led_lamp.dae
+[0.709s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/propeller_ccw.dae
+[0.718s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/propeller_cw.dae
+[0.725s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/spotlight.dae
+[0.739s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_camera.dae
+[0.746s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_camera.jpg
+[0.752s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_sensor.dae
+[0.757s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_sensor.jpg
+[0.763s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/x3.dae
+[0.768s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/x3.jpg
+[0.773s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/model.config
+[0.783s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/model.sdf
+[0.793s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/worlds/empty.sdf
+[0.802s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/iris.dae
+[0.814s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/led.dae
+[0.828s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/led_lamp.dae
+[0.839s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/propeller_ccw.dae
+[0.849s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/propeller_cw.dae
+[0.855s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/spotlight.dae
+[0.861s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_camera.dae
+[0.871s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_camera.jpg
+[0.880s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_sensor.dae
+[0.886s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_sensor.jpg
+[0.892s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/x3.dae
+[0.900s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/x3.jpg
+[0.907s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/scripts/spawn_drone.py
+[0.915s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/covision_drone_spot_micro.dsv
+[0.923s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/ament_index/resource_index/package_run_dependencies/covision_drone_spot_micro
+[0.934s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/ament_index/resource_index/parent_prefix_path/covision_drone_spot_micro
+[0.942s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/ament_prefix_path.sh
+[0.950s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/ament_prefix_path.dsv
+[0.958s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/path.sh
+[0.965s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/path.dsv
+[0.972s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.bash
+[0.978s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.sh
+[0.986s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.zsh
+[0.993s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.dsv
+[1.004s] -- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/package.dsv
+[1.026s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/ament_index/resource_index/packages/covision_drone_spot_micro
+[1.051s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/cmake/covision_drone_spot_microConfig.cmake
+[1.066s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/cmake/covision_drone_spot_microConfig-version.cmake
+[1.077s] -- Up-to-date symlink: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/package.xml
+[1.112s] Listing '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro'...
+[1.117s] Invoked command in '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro

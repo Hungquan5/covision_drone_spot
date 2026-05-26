@@ -1,0 +1,430 @@
+[0.000000] (-) TimerEvent: {}
+[0.000281] (covision_drone_spot_micro) JobQueued: {'identifier': 'covision_drone_spot_micro', 'dependencies': OrderedDict()}
+[0.000333] (covision_drone_spot_micro) JobStarted: {'identifier': 'covision_drone_spot_micro'}
+[0.016725] (covision_drone_spot_micro) JobProgress: {'identifier': 'covision_drone_spot_micro', 'progress': 'cmake'}
+[0.017516] (covision_drone_spot_micro) Command: {'cmd': ['/usr/bin/cmake', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro'], 'cwd': '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'quannh49'), ('LC_TIME', 'vi_VN'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/quannh49/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/238/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/quannh49'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/covision_drone_spot_micro'), ('TERM_PROGRAM_VERSION', '1.119.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/238/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('NVM_BIN', '/home/quannh49/.nvm/versions/node/v24.15.0/bin'), ('NVM_INC', '/home/quannh49/.nvm/versions/node/v24.15.0/include/node'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/quannh49/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/238/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'vi_VN'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/238/usr/share/code/code'), ('MANAGERPID', '2160'), ('SYSTEMD_EXEC_PID', '2336'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6898'), ('NVM_DIR', '/home/quannh49/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/quannh49/workspace/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'quannh49'), ('JOURNAL_STREAM', '8:21572'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'quannh49'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/quannh49/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/quannh49/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/quannh49/.local/bin:/home/quannh49/.nvm/versions/node/v24.15.0/bin:/home/quannh49/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/VR-QUANNH49-L:@/tmp/.ICE-unix/2306,unix/VR-QUANNH49-L:/tmp/.ICE-unix/2306'), ('GTK_EXE_PREFIX', '/snap/code/238/usr'), ('INVOCATION_ID', '96926dd260a445e1b6be6d091023ec26'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/238/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/quannh49/snap/code/238/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ISDDP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ff67a68be.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/quannh49/snap/code/238/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble:/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('IGN_GAZEBO_RESOURCE_PATH', '/share/covision_drone_spot_micro/worlds:/share/covision_drone_spot_micro/models'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'vi_VN'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'vi_VN'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/home/quannh49/snap/code/238/.local/share:/home/quannh49/snap/code/238:/snap/code/238/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro:/opt/ros/humble')]), 'shell': False}
+[0.099495] (-) TimerEvent: {}
+[0.199797] (-) TimerEvent: {}
+[0.300029] (-) TimerEvent: {}
+[0.400309] (-) TimerEvent: {}
+[0.500635] (-) TimerEvent: {}
+[0.600958] (-) TimerEvent: {}
+[0.701366] (-) TimerEvent: {}
+[0.801682] (-) TimerEvent: {}
+[0.870950] (covision_drone_spot_micro) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.901841] (-) TimerEvent: {}
+[1.002191] (-) TimerEvent: {}
+[1.102529] (-) TimerEvent: {}
+[1.187110] (covision_drone_spot_micro) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.202742] (-) TimerEvent: {}
+[1.303067] (-) TimerEvent: {}
+[1.386119] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.403187] (-) TimerEvent: {}
+[1.503669] (-) TimerEvent: {}
+[1.604039] (-) TimerEvent: {}
+[1.669694] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.699920] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.704144] (-) TimerEvent: {}
+[1.709191] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.717376] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.774100] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.804265] (-) TimerEvent: {}
+[1.904608] (-) TimerEvent: {}
+[2.005034] (-) TimerEvent: {}
+[2.076548] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.105170] (-) TimerEvent: {}
+[2.106870] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.107562] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.108645] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.126061] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.205340] (-) TimerEvent: {}
+[2.305743] (-) TimerEvent: {}
+[2.406128] (-) TimerEvent: {}
+[2.506591] (-) TimerEvent: {}
+[2.606930] (-) TimerEvent: {}
+[2.706162] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.706998] (-) TimerEvent: {}
+[2.807241] (-) TimerEvent: {}
+[2.907559] (-) TimerEvent: {}
+[2.911219] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[3.007705] (-) TimerEvent: {}
+[3.013636] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.107807] (-) TimerEvent: {}
+[3.145108] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.152860] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.161438] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.176750] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.190312] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.208043] (-) TimerEvent: {}
+[3.262040] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.269296] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.308168] (-) TimerEvent: {}
+[3.408535] (-) TimerEvent: {}
+[3.508968] (-) TimerEvent: {}
+[3.574811] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.603881] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.609089] (-) TimerEvent: {}
+[3.640095] (covision_drone_spot_micro) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.707681] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.709164] (-) TimerEvent: {}
+[3.809537] (-) TimerEvent: {}
+[3.909878] (-) TimerEvent: {}
+[4.010250] (-) TimerEvent: {}
+[4.110750] (-) TimerEvent: {}
+[4.211103] (-) TimerEvent: {}
+[4.311445] (-) TimerEvent: {}
+[4.380620] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.381145] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.411563] (-) TimerEvent: {}
+[4.511888] (-) TimerEvent: {}
+[4.606393] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.611992] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.612222] (-) TimerEvent: {}
+[4.712614] (-) TimerEvent: {}
+[4.739211] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[4.744348] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[4.764034] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[4.783094] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[4.796930] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found controller_manager: 2.53.1 (/opt/ros/humble/share/controller_manager/cmake)\n'}
+[4.812716] (-) TimerEvent: {}
+[4.913062] (-) TimerEvent: {}
+[4.999504] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found ros2_control: 2.53.1 (/opt/ros/humble/share/ros2_control/cmake)\n'}
+[5.000276] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found ros_ign_bridge: 0.244.23 (/opt/ros/humble/share/ros_ign_bridge/cmake)\n'}
+[5.013140] (-) TimerEvent: {}
+[5.113510] (-) TimerEvent: {}
+[5.213866] (-) TimerEvent: {}
+[5.314183] (-) TimerEvent: {}
+[5.317932] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[5.414387] (-) TimerEvent: {}
+[5.514856] (-) TimerEvent: {}
+[5.545555] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[5.614972] (-) TimerEvent: {}
+[5.715350] (-) TimerEvent: {}
+[5.815705] (-) TimerEvent: {}
+[5.916095] (-) TimerEvent: {}
+[6.016497] (-) TimerEvent: {}
+[6.116849] (-) TimerEvent: {}
+[6.188175] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Found ros_ign_gazebo: 0.244.23 (/opt/ros/humble/share/ros_ign_gazebo/cmake)\n'}
+[6.216979] (-) TimerEvent: {}
+[6.317299] (-) TimerEvent: {}
+[6.417589] (-) TimerEvent: {}
+[6.517959] (-) TimerEvent: {}
+[6.618449] (-) TimerEvent: {}
+[6.718776] (-) TimerEvent: {}
+[6.819070] (-) TimerEvent: {}
+[6.919399] (-) TimerEvent: {}
+[6.920054] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.965156] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Generating done\n'}
+[7.019607] (-) TimerEvent: {}
+[7.120080] (-) TimerEvent: {}
+[7.138335] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Build files have been written to: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro\n'}
+[7.151425] (covision_drone_spot_micro) CommandEnded: {'returncode': 0}
+[7.153891] (covision_drone_spot_micro) JobProgress: {'identifier': 'covision_drone_spot_micro', 'progress': 'build'}
+[7.153939] (covision_drone_spot_micro) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro', '--', '-j12', '-l12'], 'cwd': '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'quannh49'), ('LC_TIME', 'vi_VN'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/quannh49/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/238/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/quannh49'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/covision_drone_spot_micro'), ('TERM_PROGRAM_VERSION', '1.119.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/238/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('NVM_BIN', '/home/quannh49/.nvm/versions/node/v24.15.0/bin'), ('NVM_INC', '/home/quannh49/.nvm/versions/node/v24.15.0/include/node'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/quannh49/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/238/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'vi_VN'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/238/usr/share/code/code'), ('MANAGERPID', '2160'), ('SYSTEMD_EXEC_PID', '2336'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6898'), ('NVM_DIR', '/home/quannh49/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/quannh49/workspace/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'quannh49'), ('JOURNAL_STREAM', '8:21572'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'quannh49'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/quannh49/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/quannh49/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/quannh49/.local/bin:/home/quannh49/.nvm/versions/node/v24.15.0/bin:/home/quannh49/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/VR-QUANNH49-L:@/tmp/.ICE-unix/2306,unix/VR-QUANNH49-L:/tmp/.ICE-unix/2306'), ('GTK_EXE_PREFIX', '/snap/code/238/usr'), ('INVOCATION_ID', '96926dd260a445e1b6be6d091023ec26'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/238/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/quannh49/snap/code/238/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ISDDP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ff67a68be.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/quannh49/snap/code/238/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble:/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('IGN_GAZEBO_RESOURCE_PATH', '/share/covision_drone_spot_micro/worlds:/share/covision_drone_spot_micro/models'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'vi_VN'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'vi_VN'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/home/quannh49/snap/code/238/.local/share:/home/quannh49/snap/code/238:/snap/code/238/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro:/opt/ros/humble')]), 'shell': False}
+[7.220251] (-) TimerEvent: {}
+[7.224668] (covision_drone_spot_micro) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/drone_velocity_commander.dir/src/drone_velocity_commander.cpp.o\x1b[0m\n'}
+[7.230662] (covision_drone_spot_micro) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/sensor_bridge.dir/src/sensor_bridge.cpp.o\x1b[0m\n'}
+[7.243895] (covision_drone_spot_micro) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_symlink_covision_drone_spot_micro\n'}
+[7.320392] (-) TimerEvent: {}
+[7.420788] (-) TimerEvent: {}
+[7.521125] (-) TimerEvent: {}
+[7.621680] (-) TimerEvent: {}
+[7.653656] (covision_drone_spot_micro) StdoutLine: {'line': b'running egg_info\n'}
+[7.688962] (covision_drone_spot_micro) StdoutLine: {'line': b'creating covision_drone_spot_micro.egg-info\n'}
+[7.689175] (covision_drone_spot_micro) StdoutLine: {'line': b'writing covision_drone_spot_micro.egg-info/PKG-INFO\n'}
+[7.689743] (covision_drone_spot_micro) StdoutLine: {'line': b'writing dependency_links to covision_drone_spot_micro.egg-info/dependency_links.txt\n'}
+[7.690278] (covision_drone_spot_micro) StdoutLine: {'line': b'writing top-level names to covision_drone_spot_micro.egg-info/top_level.txt\n'}
+[7.690461] (covision_drone_spot_micro) StdoutLine: {'line': b"writing manifest file 'covision_drone_spot_micro.egg-info/SOURCES.txt'\n"}
+[7.721813] (-) TimerEvent: {}
+[7.799446] (covision_drone_spot_micro) StdoutLine: {'line': b"reading manifest file 'covision_drone_spot_micro.egg-info/SOURCES.txt'\n"}
+[7.800988] (covision_drone_spot_micro) StdoutLine: {'line': b"writing manifest file 'covision_drone_spot_micro.egg-info/SOURCES.txt'\n"}
+[7.821956] (-) TimerEvent: {}
+[7.848098] (covision_drone_spot_micro) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_covision_drone_spot_micro_egg\n'}
+[7.922061] (-) TimerEvent: {}
+[8.022434] (-) TimerEvent: {}
+[8.122780] (-) TimerEvent: {}
+[8.223085] (-) TimerEvent: {}
+[8.323395] (-) TimerEvent: {}
+[8.423755] (-) TimerEvent: {}
+[8.524104] (-) TimerEvent: {}
+[8.624419] (-) TimerEvent: {}
+[8.724733] (-) TimerEvent: {}
+[8.825058] (-) TimerEvent: {}
+[8.925491] (-) TimerEvent: {}
+[9.025807] (-) TimerEvent: {}
+[9.126109] (-) TimerEvent: {}
+[9.226536] (-) TimerEvent: {}
+[9.326842] (-) TimerEvent: {}
+[9.427203] (-) TimerEvent: {}
+[9.527556] (-) TimerEvent: {}
+[9.627909] (-) TimerEvent: {}
+[9.728341] (-) TimerEvent: {}
+[9.828627] (-) TimerEvent: {}
+[9.928955] (-) TimerEvent: {}
+[10.029254] (-) TimerEvent: {}
+[10.129548] (-) TimerEvent: {}
+[10.229878] (-) TimerEvent: {}
+[10.330261] (-) TimerEvent: {}
+[10.430600] (-) TimerEvent: {}
+[10.530899] (-) TimerEvent: {}
+[10.631195] (-) TimerEvent: {}
+[10.731565] (-) TimerEvent: {}
+[10.831930] (-) TimerEvent: {}
+[10.932266] (-) TimerEvent: {}
+[11.032575] (-) TimerEvent: {}
+[11.132883] (-) TimerEvent: {}
+[11.233248] (-) TimerEvent: {}
+[11.333628] (-) TimerEvent: {}
+[11.434206] (-) TimerEvent: {}
+[11.534740] (-) TimerEvent: {}
+[11.635079] (-) TimerEvent: {}
+[11.735463] (-) TimerEvent: {}
+[11.835864] (-) TimerEvent: {}
+[11.936182] (-) TimerEvent: {}
+[12.036481] (-) TimerEvent: {}
+[12.136790] (-) TimerEvent: {}
+[12.237095] (-) TimerEvent: {}
+[12.337394] (-) TimerEvent: {}
+[12.437727] (-) TimerEvent: {}
+[12.538034] (-) TimerEvent: {}
+[12.638357] (-) TimerEvent: {}
+[12.738661] (-) TimerEvent: {}
+[12.838969] (-) TimerEvent: {}
+[12.939267] (-) TimerEvent: {}
+[13.039575] (-) TimerEvent: {}
+[13.140081] (-) TimerEvent: {}
+[13.240679] (-) TimerEvent: {}
+[13.341029] (-) TimerEvent: {}
+[13.441352] (-) TimerEvent: {}
+[13.541684] (-) TimerEvent: {}
+[13.642039] (-) TimerEvent: {}
+[13.742368] (-) TimerEvent: {}
+[13.842739] (-) TimerEvent: {}
+[13.943046] (-) TimerEvent: {}
+[14.043406] (-) TimerEvent: {}
+[14.143765] (-) TimerEvent: {}
+[14.244167] (-) TimerEvent: {}
+[14.344554] (-) TimerEvent: {}
+[14.445110] (-) TimerEvent: {}
+[14.545558] (-) TimerEvent: {}
+[14.645962] (-) TimerEvent: {}
+[14.746359] (-) TimerEvent: {}
+[14.846731] (-) TimerEvent: {}
+[14.947064] (-) TimerEvent: {}
+[15.047418] (-) TimerEvent: {}
+[15.147744] (-) TimerEvent: {}
+[15.248064] (-) TimerEvent: {}
+[15.348417] (-) TimerEvent: {}
+[15.448831] (-) TimerEvent: {}
+[15.549140] (-) TimerEvent: {}
+[15.649480] (-) TimerEvent: {}
+[15.749789] (-) TimerEvent: {}
+[15.850117] (-) TimerEvent: {}
+[15.950459] (-) TimerEvent: {}
+[16.050790] (-) TimerEvent: {}
+[16.151148] (-) TimerEvent: {}
+[16.251460] (-) TimerEvent: {}
+[16.351799] (-) TimerEvent: {}
+[16.452115] (-) TimerEvent: {}
+[16.552441] (-) TimerEvent: {}
+[16.652786] (-) TimerEvent: {}
+[16.753102] (-) TimerEvent: {}
+[16.853431] (-) TimerEvent: {}
+[16.953742] (-) TimerEvent: {}
+[17.054083] (-) TimerEvent: {}
+[17.154474] (-) TimerEvent: {}
+[17.254897] (-) TimerEvent: {}
+[17.355330] (-) TimerEvent: {}
+[17.455805] (-) TimerEvent: {}
+[17.556120] (-) TimerEvent: {}
+[17.656426] (-) TimerEvent: {}
+[17.756741] (-) TimerEvent: {}
+[17.857086] (-) TimerEvent: {}
+[17.957388] (-) TimerEvent: {}
+[18.057695] (-) TimerEvent: {}
+[18.158014] (-) TimerEvent: {}
+[18.258323] (-) TimerEvent: {}
+[18.358591] (-) TimerEvent: {}
+[18.458888] (-) TimerEvent: {}
+[18.559269] (-) TimerEvent: {}
+[18.659632] (-) TimerEvent: {}
+[18.759957] (-) TimerEvent: {}
+[18.860353] (-) TimerEvent: {}
+[18.960758] (-) TimerEvent: {}
+[19.061264] (-) TimerEvent: {}
+[19.161591] (-) TimerEvent: {}
+[19.261906] (-) TimerEvent: {}
+[19.362337] (-) TimerEvent: {}
+[19.462683] (-) TimerEvent: {}
+[19.562983] (-) TimerEvent: {}
+[19.663364] (-) TimerEvent: {}
+[19.763673] (-) TimerEvent: {}
+[19.863993] (-) TimerEvent: {}
+[19.964380] (-) TimerEvent: {}
+[20.064694] (-) TimerEvent: {}
+[20.165018] (-) TimerEvent: {}
+[20.265463] (-) TimerEvent: {}
+[20.365772] (-) TimerEvent: {}
+[20.466117] (-) TimerEvent: {}
+[20.566605] (-) TimerEvent: {}
+[20.667184] (-) TimerEvent: {}
+[20.767650] (-) TimerEvent: {}
+[20.804820] (covision_drone_spot_micro) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable drone_velocity_commander\x1b[0m\n'}
+[20.867759] (-) TimerEvent: {}
+[20.968094] (-) TimerEvent: {}
+[21.068510] (-) TimerEvent: {}
+[21.168818] (-) TimerEvent: {}
+[21.269214] (-) TimerEvent: {}
+[21.369682] (-) TimerEvent: {}
+[21.470014] (-) TimerEvent: {}
+[21.570390] (-) TimerEvent: {}
+[21.612004] (covision_drone_spot_micro) StdoutLine: {'line': b'[ 75%] Built target drone_velocity_commander\n'}
+[21.670595] (-) TimerEvent: {}
+[21.770882] (-) TimerEvent: {}
+[21.871284] (-) TimerEvent: {}
+[21.971696] (-) TimerEvent: {}
+[22.071991] (-) TimerEvent: {}
+[22.172279] (-) TimerEvent: {}
+[22.272662] (-) TimerEvent: {}
+[22.372935] (-) TimerEvent: {}
+[22.473235] (-) TimerEvent: {}
+[22.573609] (-) TimerEvent: {}
+[22.673888] (-) TimerEvent: {}
+[22.774174] (-) TimerEvent: {}
+[22.874517] (-) TimerEvent: {}
+[22.974839] (-) TimerEvent: {}
+[23.075245] (-) TimerEvent: {}
+[23.175629] (-) TimerEvent: {}
+[23.275903] (-) TimerEvent: {}
+[23.376128] (-) TimerEvent: {}
+[23.476446] (-) TimerEvent: {}
+[23.576715] (-) TimerEvent: {}
+[23.676990] (-) TimerEvent: {}
+[23.777318] (-) TimerEvent: {}
+[23.877639] (-) TimerEvent: {}
+[23.977927] (-) TimerEvent: {}
+[24.078250] (-) TimerEvent: {}
+[24.178624] (-) TimerEvent: {}
+[24.278903] (-) TimerEvent: {}
+[24.379289] (-) TimerEvent: {}
+[24.479658] (-) TimerEvent: {}
+[24.579972] (-) TimerEvent: {}
+[24.680338] (-) TimerEvent: {}
+[24.780658] (-) TimerEvent: {}
+[24.880961] (-) TimerEvent: {}
+[24.981361] (-) TimerEvent: {}
+[25.081757] (-) TimerEvent: {}
+[25.182061] (-) TimerEvent: {}
+[25.282456] (-) TimerEvent: {}
+[25.382730] (-) TimerEvent: {}
+[25.483007] (-) TimerEvent: {}
+[25.583407] (-) TimerEvent: {}
+[25.683701] (-) TimerEvent: {}
+[25.784008] (-) TimerEvent: {}
+[25.884406] (-) TimerEvent: {}
+[25.984778] (-) TimerEvent: {}
+[26.085088] (-) TimerEvent: {}
+[26.185411] (-) TimerEvent: {}
+[26.285803] (-) TimerEvent: {}
+[26.386205] (-) TimerEvent: {}
+[26.486636] (-) TimerEvent: {}
+[26.586946] (-) TimerEvent: {}
+[26.687335] (-) TimerEvent: {}
+[26.787728] (-) TimerEvent: {}
+[26.888066] (-) TimerEvent: {}
+[26.988497] (-) TimerEvent: {}
+[27.088870] (-) TimerEvent: {}
+[27.189303] (-) TimerEvent: {}
+[27.289758] (-) TimerEvent: {}
+[27.390053] (-) TimerEvent: {}
+[27.419181] (covision_drone_spot_micro) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable sensor_bridge\x1b[0m\n'}
+[27.490294] (-) TimerEvent: {}
+[27.590698] (-) TimerEvent: {}
+[27.691054] (-) TimerEvent: {}
+[27.791466] (-) TimerEvent: {}
+[27.891978] (-) TimerEvent: {}
+[27.992449] (-) TimerEvent: {}
+[28.092867] (-) TimerEvent: {}
+[28.193296] (-) TimerEvent: {}
+[28.293584] (-) TimerEvent: {}
+[28.393868] (-) TimerEvent: {}
+[28.487071] (covision_drone_spot_micro) StdoutLine: {'line': b'[100%] Built target sensor_bridge\n'}
+[28.493992] (-) TimerEvent: {}
+[28.501448] (covision_drone_spot_micro) CommandEnded: {'returncode': 0}
+[28.522264] (covision_drone_spot_micro) JobProgress: {'identifier': 'covision_drone_spot_micro', 'progress': 'install'}
+[28.545260] (covision_drone_spot_micro) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro'], 'cwd': '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'quannh49'), ('LC_TIME', 'vi_VN'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/quannh49/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/238/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/quannh49'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/covision_drone_spot_micro'), ('TERM_PROGRAM_VERSION', '1.119.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/238/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('NVM_BIN', '/home/quannh49/.nvm/versions/node/v24.15.0/bin'), ('NVM_INC', '/home/quannh49/.nvm/versions/node/v24.15.0/include/node'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/quannh49/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/238/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'vi_VN'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/238/usr/share/code/code'), ('MANAGERPID', '2160'), ('SYSTEMD_EXEC_PID', '2336'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6898'), ('NVM_DIR', '/home/quannh49/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/quannh49/workspace/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'quannh49'), ('JOURNAL_STREAM', '8:21572'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'quannh49'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/quannh49/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/quannh49/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/quannh49/.local/bin:/home/quannh49/.nvm/versions/node/v24.15.0/bin:/home/quannh49/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/VR-QUANNH49-L:@/tmp/.ICE-unix/2306,unix/VR-QUANNH49-L:/tmp/.ICE-unix/2306'), ('GTK_EXE_PREFIX', '/snap/code/238/usr'), ('INVOCATION_ID', '96926dd260a445e1b6be6d091023ec26'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/238/usr/lib/locale'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'vi_VN'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/quannh49/snap/code/238/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ISDDP3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5ff67a68be.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/quannh49/snap/code/238/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble:/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('IGN_GAZEBO_RESOURCE_PATH', '/share/covision_drone_spot_micro/worlds:/share/covision_drone_spot_micro/models'), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'vi_VN'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'vi_VN'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/home/quannh49/snap/code/238/.local/share:/home/quannh49/snap/code/238:/snap/code/238/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN'), ('LC_PAPER', 'vi_VN'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/quannh49/workspace/ros2_ws/install/covision_drone_spot_micro:/opt/ros/humble')]), 'shell': False}
+[28.565759] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[28.567114] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[28.567793] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/lib/covision_drone_spot_micro/drone_velocity_commander\n'}
+[28.582093] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/lib/covision_drone_spot_micro/sensor_bridge\n'}
+[28.593718] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/pythonpath.sh\n'}
+[28.594048] (-) TimerEvent: {}
+[28.608581] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/pythonpath.dsv\n'}
+[28.634701] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[28.664189] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[28.678407] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[28.687610] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[28.694175] (-) TimerEvent: {}
+[28.700325] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro/__init__.py\n'}
+[28.728339] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/launch/drone.launch.py\n'}
+[28.754783] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/config/controllers.yaml\n'}
+[28.766572] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/materials/textures/led.jpg\n'}
+[28.776345] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/materials/textures/spotlight.jpg\n'}
+[28.786232] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/iris.dae\n'}
+[28.794305] (-) TimerEvent: {}
+[28.797597] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/led.dae\n'}
+[28.812897] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/led_lamp.dae\n'}
+[28.838498] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/propeller_ccw.dae\n'}
+[28.867580] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/propeller_cw.dae\n'}
+[28.877504] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/spotlight.dae\n'}
+[28.888824] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_camera.dae\n'}
+[28.894401] (-) TimerEvent: {}
+[28.900326] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_camera.jpg\n'}
+[28.920804] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_sensor.dae\n'}
+[28.942611] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/vi_sensor.jpg\n'}
+[28.956708] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/x3.dae\n'}
+[28.971195] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/meshes/x3.jpg\n'}
+[28.982279] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/model.config\n'}
+[28.991023] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/models/X3/model.sdf\n'}
+[28.994512] (-) TimerEvent: {}
+[29.001277] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/worlds/empty.sdf\n'}
+[29.018298] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/iris.dae\n'}
+[29.049618] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/led.dae\n'}
+[29.069302] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/led_lamp.dae\n'}
+[29.080047] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/propeller_ccw.dae\n'}
+[29.089404] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/propeller_cw.dae\n'}
+[29.094611] (-) TimerEvent: {}
+[29.101478] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/spotlight.dae\n'}
+[29.125769] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_camera.dae\n'}
+[29.156336] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_camera.jpg\n'}
+[29.176272] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_sensor.dae\n'}
+[29.185389] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/vi_sensor.jpg\n'}
+[29.194743] (-) TimerEvent: {}
+[29.201978] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/x3.dae\n'}
+[29.215715] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/meshes/x3.jpg\n'}
+[29.242684] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/scripts/spawn_drone.py\n'}
+[29.258842] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/covision_drone_spot_micro.dsv\n'}
+[29.268148] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/ament_index/resource_index/package_run_dependencies/covision_drone_spot_micro\n'}
+[29.277913] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/ament_index/resource_index/parent_prefix_path/covision_drone_spot_micro\n'}
+[29.288983] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/ament_prefix_path.sh\n'}
+[29.294847] (-) TimerEvent: {}
+[29.303204] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/ament_prefix_path.dsv\n'}
+[29.346923] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/path.sh\n'}
+[29.368746] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/environment/path.dsv\n'}
+[29.381044] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.bash\n'}
+[29.393069] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.sh\n'}
+[29.394926] (-) TimerEvent: {}
+[29.431357] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.zsh\n'}
+[29.457071] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/local_setup.dsv\n'}
+[29.465777] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/package.dsv\n'}
+[29.474434] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/ament_index/resource_index/packages/covision_drone_spot_micro\n'}
+[29.483621] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/cmake/covision_drone_spot_microConfig.cmake\n'}
+[29.494265] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/cmake/covision_drone_spot_microConfig-version.cmake\n'}
+[29.495006] (-) TimerEvent: {}
+[29.503027] (covision_drone_spot_micro) StdoutLine: {'line': b'-- Symlinking: /home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/share/covision_drone_spot_micro/package.xml\n'}
+[29.561452] (covision_drone_spot_micro) StdoutLine: {'line': b"Listing '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro'...\n"}
+[29.561691] (covision_drone_spot_micro) StdoutLine: {'line': b"Compiling '/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/install/covision_drone_spot_micro/local/lib/python3.10/dist-packages/covision_drone_spot_micro/__init__.py'...\n"}
+[29.566988] (covision_drone_spot_micro) CommandEnded: {'returncode': 0}
+[29.595173] (-) TimerEvent: {}
+[29.640251] (covision_drone_spot_micro) JobEnded: {'identifier': 'covision_drone_spot_micro', 'rc': 0}
+[29.647904] (-) EventReactorShutdown: {}

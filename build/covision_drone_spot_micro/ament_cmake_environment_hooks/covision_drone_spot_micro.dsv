@@ -1,0 +1,2 @@
+prepend-non-duplicate;IGN_GAZEBO_RESOURCE_PATH;/share/covision_drone_spot_micro/models
+prepend-non-duplicate;IGN_GAZEBO_RESOURCE_PATH;/share/covision_drone_spot_micro/worlds

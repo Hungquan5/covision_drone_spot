@@ -1,0 +1,8 @@
+source;share/covision_drone_spot_micro/hook/cmake_prefix_path.ps1
+source;share/covision_drone_spot_micro/hook/cmake_prefix_path.dsv
+source;share/covision_drone_spot_micro/hook/cmake_prefix_path.sh
+source;share/covision_drone_spot_micro/local_setup.bash
+source;share/covision_drone_spot_micro/local_setup.dsv
+source;share/covision_drone_spot_micro/local_setup.ps1
+source;share/covision_drone_spot_micro/local_setup.sh
+source;share/covision_drone_spot_micro/local_setup.zsh

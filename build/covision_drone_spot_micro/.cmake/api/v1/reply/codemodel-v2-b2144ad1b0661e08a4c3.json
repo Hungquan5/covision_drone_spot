@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5388b69b0fe12956d31f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "covision_drone_spot_micro",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_covision_drone_spot_micro_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_covision_drone_spot_micro_egg-8c4e853c9ed4cc88f378.json",
+					"name" : "ament_cmake_python_build_covision_drone_spot_micro_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_covision_drone_spot_micro::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_covision_drone_spot_micro-22258a285c6caded3bed.json",
+					"name" : "ament_cmake_python_symlink_covision_drone_spot_micro",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "covision_drone_spot_micro_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-covision_drone_spot_micro_uninstall-d26ec80c1a909b2a6e5c.json",
+					"name" : "covision_drone_spot_micro_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "drone_velocity_commander::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-drone_velocity_commander-06af24402232bd028ef2.json",
+					"name" : "drone_velocity_commander",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sensor_bridge::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sensor_bridge-24d0398198c616c2d141.json",
+					"name" : "sensor_bridge",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-709de8fa28b00a35fe32.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro/build/covision_drone_spot_micro",
+		"source" : "/home/quannh49/workspace/ros2_ws/src/covision_drone_spot_micro"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

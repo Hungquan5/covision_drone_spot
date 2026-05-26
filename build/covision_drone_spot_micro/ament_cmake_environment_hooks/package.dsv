@@ -1,0 +1,4 @@
+source;share/covision_drone_spot_micro/local_setup.bash
+source;share/covision_drone_spot_micro/local_setup.dsv
+source;share/covision_drone_spot_micro/local_setup.sh
+source;share/covision_drone_spot_micro/local_setup.zsh

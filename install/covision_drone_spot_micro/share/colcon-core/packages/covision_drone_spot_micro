@@ -1,0 +1,1 @@
+controller_manager:forward_command_controller:geometry_msgs:hardware_interface:ign_ros2_control:joint_state_broadcaster:nav_msgs:rclcpp:rclpy:ros2_control:ros_ign_bridge:ros_ign_gazebo:sensor_msgs:std_msgs

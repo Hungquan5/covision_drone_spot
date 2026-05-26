@@ -1,0 +1,4 @@
+source;share/covision_drone_spot_micro/environment/ament_prefix_path.sh
+source;share/covision_drone_spot_micro/environment/path.sh
+source;share/covision_drone_spot_micro/environment/pythonpath.sh
+source;share/covision_drone_spot_micro/environment/covision_drone_spot_micro.dsv

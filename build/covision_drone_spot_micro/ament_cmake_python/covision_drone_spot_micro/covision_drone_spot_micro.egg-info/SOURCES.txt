@@ -1,0 +1,6 @@
+setup.py
+covision_drone_spot_micro/__init__.py
+covision_drone_spot_micro.egg-info/PKG-INFO
+covision_drone_spot_micro.egg-info/SOURCES.txt
+covision_drone_spot_micro.egg-info/dependency_links.txt
+covision_drone_spot_micro.egg-info/top_level.txt
